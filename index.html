@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Сравнительная характеристика</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      /* Фоновое изображение для всей страницы */
+      background-image: url('https://i.pinimg.com/736x/73/81/3d/73813d76f7594fdf92b3b20338bbbb92.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Основной контейнер с отступами и стилями */
+    .content-container {
+      margin: 50px auto; /* Отступ сверху и по горизонтали, по центру страницы */
+      max-width: 900px; /* Максимальная ширина блока */
+      background-color: rgba(191, 72, 70, 0.9); /* Полупрозрачный фон */
+      padding: 30px; /* Увеличенные внутренние отступы */
+      border-radius: 15px;
+      border: 1px solid #ccc;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      text-align: center; /* Центрирование текста внутри */
+    }
+
+    /* Заголовок */
+    .content-container h1 {
+      margin: 0 0 20px 0;
+      font-size: 2em;
+    }
+
+    /* Вопрос */
+    .content-container p.question {
+      font-size: 24px;
+      font-weight: bold;
+      margin: 10px 0 20px 0;
+    }
+
+    /* Основной текст */
+    .content-container p.description {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="content-container">
+    <h1>Lamborghini VS Voyah VS Jaguar</h1>
+    <p class="question"><strong>ЧТО ВЫБЕРЕШЬ ТЫ?</strong></p>
+    <p class="description">
+      Здесь каждый параметр — это не просто характеристика, а часть истории о том, каким может быть транспорт будущего: красивым, разумным и экологичным.
+    </p>
+  </div>
+
+  <div class="container">
+    <div class="comparison-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Характеристика</th>
+            <th>
+              <span class="brand lamborghini">Lamborghini</span>
+              <details>
+                <summary>О производителе</summary>
+                Итальянский производитель спортивных автомобилей класса люкс
+              </details>
+            </th>
+            <th>
+              <span class="brand voyah">Voyah</span>
+              <details>
+                <summary>О производителе</summary>
+                Китайский бренд электрических и гибридных автомобилей
+              </details>
+            </th>
+            <th>
+              <span class="brand jaguar">Jaguar</span>
+              <details>
+                <summary>О производителе</summary>
+                Британский производитель премиальных автомобилей
+              </details>
+            </th>
+          </tr>
+        </thead>
+        
+        <tbody>
+          <tr>
+            <td>Дорогая модель</td>
+            <td>Aventador SVJ</td>
+            <td>Voyah Free</td>
+            <td>Jaguar F-Type R</td>
+          </tr>
+          <tr>
+            <td>Доступная модель</td>
+            <td>Huracán EVO</td>
+            <td>Voyah Dreamer</td>
+            <td>Jaguar XE</td>
+          </tr>
+          <tr>
+            <td>Двигатель</td>
+            <td>6.5 V12</td>
+            <td>Электрический</td>
+            <td>V8, 5.0 л</td>
+          </tr>
+          <tr>
+            <td>Расход топлива</td>
+            <td>15 л/100 км</td>
+            <td><mark>около 3л</mark></td>
+            <td>6-12 л/100км</td>
+          </tr>
+          <tr>
+            <td>Разгон 0-100 км/ч</td>
+            <td><mark>2.8 сек</mark></td>
+            <td>4.6 сек</td>
+            <td>5.4 сек</td>
+          </tr>
+          <tr>
+            <td>Экологичность</td>
+            <td>EURO 6</td>
+            <td><mark>EV сертификация</mark></td>
+            <td>EURO 6 / EV</td>
+          </tr>
+          <tr>
+            <td>Гарантия</td>
+            <td>3 года</td>
+            <td><mark>5 лет</mark></td>
+            <td><mark>5 лет</mark></td>
+          </tr>
+          <tr>
+            <td>Макс. скорость</td>
+            <td><mark>350 км/ч</mark></td>
+            <td>200 км/ч</td>
+            <td>300 км/ч</td>
+          </tr>
+          <tr>
+            <td>Трансмиссия</td>
+            <td>Автоматическая</td>
+            <td>Автоматическая</td>
+            <td>Автоматическая</td>
+          </tr>
+          <tr>
+            <td>Передачи</td>
+            <td>7</td>
+            <td>1 (электро)</td>
+            <td>8</td>
+          </tr>
+        </tbody>
+        
+        <tfoot>
+          <tr>
+            <td colspan="4">
+              <details>
+                <summary><strong>Дополнительная информация</strong></summary>
+                <p><strong>Lamborghini</strong> — итальянский производитель суперкаров, известный агрессивным дизайном и мощными двигателями.</p>
+                <p><strong>Voyah</strong> — китайский бренд премиальных электромобилей, ориентированный на экологичность и комфорт.</p>
+                <p><strong>Jaguar</strong> — британская марка, сочетающая спортивный стиль с элегантностью и технологичностью.</p>
+              </details>
+            </td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    
+    body {
+      /* Фоновое изображение для всей страницы */
+      background-image: url('https://i.pinimg.com/736x/73/81/3d/73813d76f7594fdf92b3b20338bbbb92.jpg');
+      padding: 20px;
+    }
+    
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    
+    .comparison-table {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    
+    /* ЖИРНАЯ РАЗЛИНЕЙКА ТАБЛИЦЫ */
+    thead th, tbody td, tfoot td {
+      border: 2px solid #555; /* Увеличена толщина границ */
+    }
+    
+    thead th {
+      background: #f8f9fa;
+      padding: 12px;
+    }
+    
+    tbody td, tfoot td {
+      padding: 10px;
+      background: #f8f9fa;
+    }
+    
+    td:first-child {
+      text-align: left;
+      padding-left: 15px;
+      font-weight: 500;
+      width: 25%;
+    }
+    
+    .brand {
+      font-weight: bold;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 5px;
+      display: inline-block;
+    }
+    
+    .lamborghini { background: #3738a054; }
+    .voyah { background: #407d86; }
+    .jaguar { background: #873f3f; }
+    
+    details {
+      margin-top: 5px;
+      font-size: 0.9em;
+      color: #666;
+    }
+    
+    summary {
+      cursor: pointer;
+      font-size: 0.85em;
+      color: #888;
+    }
+    
+    tfoot td {
+      font-style: italic;
+      color: #666;
+      text-align: center;
+    }
+    
+    mark {
+      background-color: #9d9cd3;
+      padding: 2px 5px;
+      border-radius: 3px;
+      font-weight: bold;
+    }
+  </style>
+</body>
+</html>
